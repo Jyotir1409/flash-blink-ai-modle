@@ -1,4 +1,4 @@
-# Flash Blink AI
+# Flash Blink AI Open core risk computer opreater cmd installing process
 
 An open-core, terminal-based AI assistant scaffold for coding help and **user-approved** computer actions.
 
